@@ -1,0 +1,45 @@
+MobaCut — Ketentuan penggunaan / Terms of use
+
+(Bahasa Indonesia)
+
+Hak cipta 2026 Rafli Haekal Lutfani. Semua hak dilindungi.
+
+MobaCut gratis untuk diunduh dan dipakai siapa saja. Namun MobaCut BUKAN aplikasi
+sumber terbuka. Kamu TIDAK boleh:
+  - mengubah, membongkar, atau membuat karya turunan dari aplikasi ini;
+  - menjual, menyewakan, atau menarik bayaran atas aplikasi ini;
+  - mengunggah ulang atau menyebarkannya sebagai milik atau buatanmu sendiri.
+
+Aplikasi ini diberikan "apa adanya", tanpa jaminan apa pun. Penggunaan sepenuhnya
+risiko kamu sendiri.
+
+Ketentuan di atas berlaku untuk kode dan karya MobaCut sendiri. Ketentuan ini TIDAK
+berlaku untuk komponen sumber terbuka yang ikut dibundel (antara lain FFmpeg, x264,
+Python, FreeType, HarfBuzz, zlib, dan huruf serta ikon). Tiap komponen itu tetap
+memakai lisensinya masing-masing, dan tidak ada satu pun bagian dari ketentuan ini
+yang membatasi hak yang diberikan lisensi tersebut (termasuk hak yang diberikan GNU GPL
+untuk FFmpeg dan x264). Rincian lisensi komponen sumber terbuka ada di
+LISENSI-sumber-terbuka.md dan di dalam aplikasi (Bantuan dan tentang > Lisensi).
+
+------------------------------------------------------------------------------------
+
+(English)
+
+Copyright 2026 Rafli Haekal Lutfani. All rights reserved.
+
+MobaCut is free to download and use by anyone. However, MobaCut is NOT open-source
+software. You may NOT:
+  - modify, reverse-engineer, or make derivative works of this app;
+  - sell, rent, or charge for this app;
+  - re-upload or distribute it as your own or as something you made.
+
+This app is provided "as is", without warranty of any kind. You use it entirely at
+your own risk.
+
+The terms above apply to MobaCut's own code and work. They do NOT apply to the
+open-source components bundled with it (including FFmpeg, x264, Python, FreeType,
+HarfBuzz, zlib, and the fonts and icons). Each of those components keeps its own
+license, and nothing in these terms limits the rights granted by those licenses
+(including the rights granted by the GNU GPL for FFmpeg and x264). Details of the
+open-source component licenses are in LISENSI-sumber-terbuka.md and inside the app
+(Help and about > Licenses).
